@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+nav a {
+    font-size: 24px;
+    font-family: "Roboto", sans-serif;
+    color: black;
+    text-underline-offset: 10px;
+    text-decoration-thickness: 5px;
+}
+
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 94px;
+}
+
+header {
+    display: flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* flex-direction: column; */
+}
+
+body {
+    background-color: beige;
+    width: 960px;
+    /* height: 978px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0;
+}
+
+#boulderingText {
+    font-size: 64px;
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+
+}
+
+main {
+    display: flex;
+    margin: 0;
+    margin-top: 66px;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+}
+
+.image1Wrapper, .image2Wrapper, .image3Wrapper {
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+}
+
+img {
+    margin: 0;
+}
+
+.image1Wrapper ul, .image2Wrapper ul, .image3Wrapper ul {
+    font-size: 17px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.imagesWrapper {
+    display: flex;
+    gap: 90px;
+    margin-top: 55px;
+}
